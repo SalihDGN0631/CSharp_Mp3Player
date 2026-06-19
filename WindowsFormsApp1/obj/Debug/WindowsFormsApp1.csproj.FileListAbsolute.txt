@@ -1,0 +1,106 @@
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CopyComplete
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Asio.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Core.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Midi.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Wasapi.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinForms.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinMM.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.AccessControl.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Asio.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Core.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Midi.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Wasapi.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinForms.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinMM.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.AccessControl.xml
+C:\Users\Nevzat DOĞAN\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csprojResolveAssemblyReference.cache
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.Cache
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Asio.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Core.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Midi.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Wasapi.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinMM.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.PlatformServices.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.PlatformServices.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.pdb
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.xml
+C:\Users\lenova\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\AxInterop.WMPLib.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.PlatformServices.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.PlatformServices.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.dll
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Auth.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.Core.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.pdb
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Google.Apis.YouTube.v3.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Microsoft.Win32.Registry.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Asio.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Core.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Midi.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.Wasapi.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\NAudio.WinMM.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\Newtonsoft.Json.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\System.Security.Principal.Windows.xml
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csprojResolveAssemblyReference.cache
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\Bu Disk\Flash\P\C#\Mp3Player\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.Cache
